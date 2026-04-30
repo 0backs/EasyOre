@@ -1,0 +1,8 @@
+name: EasyOre
+version: '$version'
+
+main: org.Pursar.easyOre.EasyOre
+api-version: '1.21.4'
+load: POSTWORLD
+
+authors: [ Pursar ]
